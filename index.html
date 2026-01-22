@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="wrapper">
+     <header>
+        <h2>My Collection</h2>
+        <div class="head">
+            <p class="search-icon"><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M784-120 532-372q-30 24-69 38t-83 14q-109 0-184.5-75.5T120-580q0-109 75.5-184.5T380-840q109 0 184.5 75.5T640-580q0 44-14 83t-38 69l252 252-56 56ZM380-400q75 0 127.5-52.5T560-580q0-75-52.5-127.5T380-760q-75 0-127.5 52.5T200-580q0 75 52.5 127.5T380-400Z"/></svg></p> <input class="search" placeholder="Search Items..." type="search">
+        <select class="alltags" name="" id="">
+            <option value="All">All</option>
+            <option value="Design">Design</option>
+            <option value="Productivity">Productivity</option>
+            <option value="Development">Development</option>
+        </select>
+        </div>
+    </header>
+    <main>
+        <!-- <div class="items-container">
+            <div class="items">
+                <img src="react.jpg" height="130px" alt="">
+                <span class="tag">Development</span>
+                <div class="info"><h3>React Documentation</h3>
+                    <p class="subhead">Official react document for learning and reffrence</p>
+                    <a href="">visit</a>
+                    <button class="edit">Edit</button>
+                    <button class="del">Del</button></div>
+                </div>
+                
+                <div class="items">
+                    <img src="react.jpg" height="130px" alt="">
+                    <span class="tag">Development</span>
+                    <div class="info"><h3>React Documentation</h3>
+                        <p class="subhead">Official react document for learning and reffrence</p>
+                        <a href="">visit</a>
+                        <button>Add</button>
+                        <button>Del</button></div>
+                    </div>
+                    
+            </div> -->
+        </div>
+    </main>
+    <footer>
+        <div class="addbtn">
+            +
+        </div>
+    </footer>
+   </div>
+
+    <div class="additems" id="form">
+        <h2>Add New Item</h2><span class="cancel" style="position: absolute; left:234px; top: 27px;">X</span>
+        <h6 style="color: rgb(150, 150, 150);">Add a new item to your collections. Fill in the detailsbelow.</h6>
+        <form action="">
+            <label for="">Title <span style="color: red;">*</span></label><br>
+            <input type="text" class="title" required placeholder="Enter item title">
+            <input type="text" class="id" style="display: none;"><br>
+
+            <label for="">Description <span style="color: red;">*</span></label><br>
+            <input type="text" class="sub" required placeholder="Enter Description"><br>
+
+            <label for="">Tag/label <span style="color: red;">*</span></label><br>
+            <input type="text" class="label" required placeholder="Enter tag"><br>
+
+            <label for="">Img(url)<span style="color: red;">*</span></label><br>
+            <input type="url" class="imgurl" required placeholder="Enter img url"><br>
+
+            <label for="">Link(url)<span style="color: red;">*</span></label><br>
+            <input type="url" class="linkurl" required placeholder="Enter link to visit"><br>
+            <div class="btns">
+                <button class="cancel">Cancel</button>
+            <button class="add">Save</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
